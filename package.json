@@ -1,0 +1,21 @@
+{
+  "name": "tcp-messenger",
+  "version": "1.0.0",
+  "description": "A real-time messaging application using Node.js and TCP sockets",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "node client.js"
+  },
+  "keywords": [
+    "tcp",
+    "messaging",
+    "real-time",
+    "chat"
+  ],
+  "author": "Node.js Developer",
+  "license": "MIT",
+  "engines": {
+    "node": ">=12.0.0"
+  }
+}
